@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for SignalMatrix AI. Learn how we collect, use, and protect your personal information and healthcare data. HIPAA-compliant data handling with AES-256 encryption. AI data processing transparency, GDPR compliance, and sub-processor list.">
+<title>Privacy Policy | SignalMatrix AI</title>
+<link rel="icon" href="/assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/foundations.css">
+<link rel="stylesheet" href="/assets/css/components.css">
+<link rel="stylesheet" href="/assets/css/legal-doc.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="main-nav">
+  <a href="/" style="display:flex;align-items:center;text-decoration:none;">
+    <img src="/assets/img/logo.png" alt="SignalMatrix AI" style="height:28px;width:auto;display:block;">
+  </a>
+  <div class="nav-links">
+    <div style="position:relative;">
+      <div class="nav-link" onclick="toggleNav('v')">Verticals <i data-lucide="chevron-down" style="width:14px;height:14px;"></i></div>
+      <div class="nav-dropdown" id="nav-v" style="display:none;">
+        <a class="nav-dropdown-item" href="/healthcare/">Healthcare</a>
+        <a class="nav-dropdown-item" href="/education/">Education</a>
+        <a class="nav-dropdown-item" href="/service/">Service</a>
+        <a class="nav-dropdown-item" href="/product/">Product</a>
+      </div>
+    </div>
+    <div style="position:relative;">
+      <div class="nav-link" onclick="toggleNav('s')">Solutions <i data-lucide="chevron-down" style="width:14px;height:14px;"></i></div>
+      <div class="nav-dropdown" id="nav-s" style="display:none;">
+        <a class="nav-dropdown-item" href="/aeo-llm-visibility/">AEO / LLM Visibility</a>
+        <a class="nav-dropdown-item" href="/ai-agents/">Intelligent Automation</a>
+        <a class="nav-dropdown-item" href="/ai-crm/">CRM Revenue Capture</a>
+      </div>
+    </div>
+    <a class="nav-link" href="/about/">About</a>
+    <a class="nav-link" href="/pricing/">Pricing</a>
+    <a class="nav-link" href="/contact/">Contact</a>
+  </div>
+  <button class="btn btn--primary" onclick="window.location='/contact/'">
+    Book Strategy Call <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section style="padding: 96px 0 48px; background: var(--navy-900); position: relative; overflow: hidden;">
+  <div style="position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,0.025) 1px, transparent 1px); background-size: 20px 20px; pointer-events: none;"></div>
+  <div class="shell" style="max-width: 1280px; margin: 0 auto; padding: 0 64px; position: relative; z-index: 1;">
+    <div style="margin-bottom: 16px; display: flex; align-items: center; gap: 12px;">
+      <span style="display: inline-block; width: 48px; height: 2px; background: var(--brand-green);"></span>
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg);">Legal</span>
+    </div>
+    <h1 class="hero-h1" style="font-family: var(--font-display); font-size: 56px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.08; color: var(--fg); margin: 0 0 16px 0; text-wrap: balance;">Privacy Policy</h1>
+    <p style="font-size: 14px; color: var(--fg-dim); font-weight: 500; margin: 0;">Last Updated: May 26, 2026</p>
+  </div>
+</section>
+
+<!-- DOCUMENT BODY -->
+<section style="padding: 0 0 96px;">
+  <div class="shell" style="max-width: 1280px; margin: 0 auto; padding: 0 64px;">
+
+    <!-- Mobile TOC -->
+    <div class="toc-mobile" style="display: none; margin-bottom: 32px; margin-top: 32px;">
+      <details style="background: var(--navy-800); border: 1px solid var(--stroke-1); border-radius: var(--radius-lg); overflow: hidden;">
+        <summary style="padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; font-size: 14px; font-weight: 600; color: var(--fg);">
+          Jump to section
+          <i data-lucide="chevron-down" style="width:16px;height:16px;color:var(--fg-dim);"></i>
+        </summary>
+        <div style="padding: 8px 12px 12px; display: flex; flex-direction: column; gap: 2px; border-top: 1px solid var(--stroke-3);">
+          <a href="#s1" class="toc-link">1. Introduction</a>
+          <a href="#s2" class="toc-link">2. Information We Collect</a>
+          <a href="#s3" class="toc-link">3. How We Use Your Information</a>
+          <a href="#s4" class="toc-link">4. How We Share Your Information</a>
+          <a href="#s5" class="toc-link">5. AI Data Processing</a>
+          <a href="#s6" class="toc-link">6. Automated Decision-Making</a>
+          <a href="#s7" class="toc-link">7. HIPAA-Ready Practices</a>
+          <a href="#s8" class="toc-link">8. Cookies and Tracking</a>
+          <a href="#s9" class="toc-link">9. Data Security</a>
+          <a href="#s10" class="toc-link">10. Data Retention</a>
+          <a href="#s11" class="toc-link">11. Your Rights</a>
+          <a href="#s12" class="toc-link">12. California (CCPA)</a>
+          <a href="#s13" class="toc-link">13. GDPR Rights</a>
+          <a href="#s14" class="toc-link">14. Children's Privacy</a>
+          <a href="#s15" class="toc-link">15. Third-Party Links</a>
+          <a href="#s16" class="toc-link">16. Changes to This Policy</a>
+          <a href="#s17" class="toc-link">17. Do Not Track Signals</a>
+          <a href="#s18" class="toc-link">18. User-Generated Content</a>
+          <a href="#s19" class="toc-link">19. Contact Us</a>
+        </div>
+      </details>
+    </div>
+
+    <!-- Layout -->
+    <div class="doc-layout" style="display: grid; grid-template-columns: 220px 1fr; gap: 64px; align-items: start; margin-top: 48px;">
+
+      <!-- TOC Rail -->
+      <aside class="toc-rail" style="position: sticky; top: 88px; max-height: calc(100vh - 120px); overflow-y: auto;">
+        <div style="font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-dim); margin-bottom: 12px; padding: 0 12px;">Contents</div>
+        <nav style="display: flex; flex-direction: column; gap: 2px;">
+          <a href="#s1" class="toc-link" data-section="s1">1. Introduction</a>
+          <a href="#s2" class="toc-link" data-section="s2">2. Information We Collect</a>
+          <a href="#s3" class="toc-link" data-section="s3">3. How We Use Your Information</a>
+          <a href="#s4" class="toc-link" data-section="s4">4. How We Share Your Information</a>
+          <a href="#s5" class="toc-link" data-section="s5">5. AI Data Processing</a>
+          <a href="#s6" class="toc-link" data-section="s6">6. Automated Decision-Making</a>
+          <a href="#s7" class="toc-link" data-section="s7">7. HIPAA-Ready Practices</a>
+          <a href="#s8" class="toc-link" data-section="s8">8. Cookies and Tracking</a>
+          <a href="#s9" class="toc-link" data-section="s9">9. Data Security</a>
+          <a href="#s10" class="toc-link" data-section="s10">10. Data Retention</a>
+          <a href="#s11" class="toc-link" data-section="s11">11. Your Rights</a>
+          <a href="#s12" class="toc-link" data-section="s12">12. California (CCPA)</a>
+          <a href="#s13" class="toc-link" data-section="s13">13. GDPR Rights</a>
+          <a href="#s14" class="toc-link" data-section="s14">14. Children's Privacy</a>
+          <a href="#s15" class="toc-link" data-section="s15">15. Third-Party Links</a>
+          <a href="#s16" class="toc-link" data-section="s16">16. Changes to This Policy</a>
+          <a href="#s17" class="toc-link" data-section="s17">17. Do Not Track Signals</a>
+          <a href="#s18" class="toc-link" data-section="s18">18. User-Generated Content</a>
+          <a href="#s19" class="toc-link" data-section="s19">19. Contact Us</a>
+        </nav>
+      </aside>
+
+      <!-- Doc content -->
+      <div style="background: var(--navy-800); border: 1px solid var(--stroke-1); border-radius: 16px; padding: 48px 56px;">
+
+        <!-- S1 -->
+        <div id="s1" class="doc-section">
+          <h2 class="doc-h2">1. Introduction</h2>
+          <p class="doc-p">SignalMatrix AI ("we," "us," or "our") respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website signalmatrixai.com or use our services.</p>
+          <p class="doc-p">By accessing or using our website, you agree to the terms of this Privacy Policy. If you do not agree, please do not use our website or services.</p>
+        </div>
+
+        <!-- S2 -->
+        <div id="s2" class="doc-section">
+          <h2 class="doc-h2">2. Information We Collect</h2>
+          <h3 class="doc-h3">2.1 Information You Provide</h3>
+          <ul class="doc-ul">
+            <li><strong>Contact Information:</strong> Name, email address, phone number, and practice name when you fill out our contact form or request a strategy audit.</li>
+            <li><strong>Business Information:</strong> Practice type, marketing budget range, and service interests you select on our forms.</li>
+            <li><strong>Communications:</strong> Any messages, feedback, or other information you send to us via email, phone, or our contact forms.</li>
+          </ul>
+          <h3 class="doc-h3">2.2 Information Collected Automatically</h3>
+          <ul class="doc-ul">
+            <li><strong>Device Information:</strong> Browser type, operating system, device type, and screen resolution.</li>
+            <li><strong>Usage Data:</strong> Pages visited, time spent on pages, click patterns, and referring URLs.</li>
+            <li><strong>Cookies and Tracking Technologies:</strong> We use cookies, web beacons, and similar technologies to enhance your experience and gather analytics. See Section 6 for details.</li>
+            <li><strong>IP Address:</strong> Your Internet Protocol address for analytics and security purposes.</li>
+            <li><strong>Chatbot Interactions:</strong> Our website includes an AI-powered chat assistant. When you interact with the chatbot, we collect your messages, responses, and session metadata to respond to inquiries and improve the assistant's performance. Chat transcripts are retained for up to 90 days.</li>
+          </ul>
+          <h3 class="doc-h3">2.3 AI Receptionist Voice Data Collection</h3>
+          <p class="doc-p">The AI receptionist widget on the page collects:</p>
+          <ul class="doc-ul">
+            <li>Voice recordings</li>
+            <li>Transcriptions of spoken conversations</li>
+            <li>User microphone access permissions</li>
+          </ul>
+          <p class="doc-p"><strong>Voice Data (AI Receptionist):</strong> When you use our AI Receptionist voice assistant, we collect and process your voice recordings and transcriptions. This data is used solely to respond to your inquiry and is not retained beyond 30 days unless you become a client. Voice data is encrypted in transit and at rest. By using the voice assistant, you consent to the recording and processing of your audio input.</p>
+        </div>
+
+        <!-- S3 -->
+        <div id="s3" class="doc-section">
+          <h2 class="doc-h2">3. How We Use Your Information</h2>
+          <p class="doc-p">We use the information we collect to:</p>
+          <ul class="doc-ul">
+            <li>Respond to your inquiries and provide requested services</li>
+            <li>Send you marketing communications about our services (with your consent)</li>
+            <li>Improve our website, services, and user experience</li>
+            <li>Analyze website usage and optimize performance</li>
+            <li>Protect against fraudulent or unauthorized activity</li>
+            <li>Comply with legal obligations</li>
+          </ul>
+          <h3 class="doc-h3">3.1 Automated Decision-Making / AI Processing</h3>
+          <p class="doc-p"><strong>Automated Processing:</strong> We use artificial intelligence and machine learning systems to power our AI Receptionist and chat assistant. These systems process your inputs automatically to generate responses. No automated decisions are made about your eligibility for services, creditworthiness, or other legally significant outcomes without human review.</p>
+        </div>
+
+        <!-- S4 -->
+        <div id="s4" class="doc-section">
+          <h2 class="doc-h2">4. How We Share Your Information</h2>
+          <p class="doc-p">We do not sell your personal information. We may share your information with:</p>
+          <ul class="doc-ul">
+            <li><strong>Service Providers:</strong> Third-party vendors who assist us in operating our website and delivering services (e.g., email providers, analytics platforms, CRM systems).</li>
+            <li><strong>Legal Requirements:</strong> When required by law, regulation, or legal process.</li>
+            <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets.</li>
+            <li><strong>With Your Consent:</strong> When you explicitly authorize us to share your information.</li>
+          </ul>
+        </div>
+
+        <!-- S5 -->
+        <div id="s5" class="doc-section">
+          <h2 class="doc-h2">5. AI Data Processing</h2>
+          <p class="doc-p">SignalMatrix AI uses artificial intelligence and large language model (LLM) technology to power several of our Services, including our AI chat assistant, AI-powered audits, and analytics features. This section explains how your data interacts with our AI systems.</p>
+          <p class="doc-p"><strong>AI Service Providers:</strong> We use the following third-party AI inference providers to process queries on our behalf:</p>
+          <ul class="doc-ul">
+            <li><strong>Groq, Inc.</strong> (Llama 3.3 70B) — Primary AI chat inference provider. Data retention: 30 days. Location: United States.</li>
+            <li><strong>Anthropic, PBC</strong> (Claude) — Fallback AI chat provider. Data retention: 7 days. Location: United States.</li>
+            <li><strong>Google LLC</strong> (Gemini 2.0 Flash) — AI audit engine and secondary chat fallback. Data retention: per Google Data Processing terms. Location: United States.</li>
+          </ul>
+          <p class="doc-p"><strong>What Data Is Sent to AI Providers:</strong> When you interact with our AI chat assistant or use our AI-powered audit tools, the text of your query is transmitted to one of the above providers for processing. We minimize the personal data included in AI requests — personal identifiers (names, email addresses, phone numbers) are stripped or anonymized before transmission wherever technically feasible. We do NOT send Protected Health Information (PHI) to AI providers unless explicitly authorized under a signed BAA.</p>
+          <p class="doc-p"><strong>No Model Training:</strong> All AI providers listed above are used under API-tier or commercial terms that prohibit the use of your input data to train, fine-tune, or improve their AI models. Your data is processed solely to generate a response to your query and is not incorporated into any AI training dataset.</p>
+          <p class="doc-p"><strong>AI Output Accuracy:</strong> AI-generated responses may contain inaccuracies or incomplete information. AI outputs are provided for informational purposes only and should not be considered professional advice. Users are encouraged to verify AI-generated information independently. You may request human review of any AI-generated output by contacting us.</p>
+          <p class="doc-p"><strong>Sub-Processor Transparency:</strong> A complete list of our AI and other sub-processors, including their purposes, data retention periods, and data processing agreement status, is available upon request. We provide clients at least 30 days' advance notice before engaging any new AI sub-processor.</p>
+        </div>
+
+        <!-- S6 -->
+        <div id="s6" class="doc-section">
+          <h2 class="doc-h2">6. Automated Decision-Making</h2>
+          <p class="doc-p">SignalMatrix AI uses artificial intelligence to generate recommendations, insights, and content. We are committed to transparency about how these systems work and your rights regarding automated processing.</p>
+          <p class="doc-p"><strong>How We Use AI-Assisted Processing:</strong> Our AI systems may be used for: generating responses to chat inquiries, producing content recommendations, analyzing website performance and SEO metrics, scoring lead engagement and campaign effectiveness, and generating audit reports on AI/LLM visibility. These outputs are <strong>recommendations only</strong> — they do not constitute binding decisions.</p>
+          <p class="doc-p"><strong>No Legally Significant Automated Decisions:</strong> We do not make automated decisions that produce legal effects or similarly significantly affect you without human involvement. Specifically, no automated decisions are made regarding: service eligibility, pricing or creditworthiness, employment or professional standing, access to or denial of services, or any outcome with legal or contractual consequences.</p>
+          <h3 class="doc-h3">Your Rights Regarding Automated Processing</h3>
+          <p class="doc-p">You have the right to:</p>
+          <ul class="doc-ul">
+            <li><strong>Request Human Intervention:</strong> You may request that a human review any AI-generated output, recommendation, or assessment related to your account or services.</li>
+            <li><strong>Contest AI Recommendations:</strong> You may contest any recommendation or assessment generated by our AI systems and request a manual review.</li>
+            <li><strong>Obtain an Explanation:</strong> You may request a clear explanation of the logic, significance, and intended consequences of any automated processing applied to your data.</li>
+            <li><strong>Opt Out:</strong> Where technically feasible, you may request that certain processing activities be performed without AI assistance.</li>
+          </ul>
+          <p class="doc-p">To exercise any of these rights, contact us at <a href="mailto:j.falero@signalmatrixai.com">j.falero@signalmatrixai.com</a> with the subject line "AI Processing Rights Request."</p>
+        </div>
+
+        <!-- S7 -->
+        <div id="s7" class="doc-section">
+          <h2 class="doc-h2">7. HIPAA-Ready Practices</h2>
+          <p class="doc-p">As a healthcare agency, we take the protection of health information seriously. Our website does not collect Protected Health Information (PHI). When engaged by healthcare practices, we implement the following HIPAA-ready workflows:</p>
+          <ul class="doc-ul">
+            <li><strong>Business Associate Agreement (BAA):</strong> We execute a signed BAA with every healthcare client before any work begins that may involve access to patient data. Our BAA covers obligations, permitted uses, safeguards, breach notification procedures, and termination protocols in accordance with 45 CFR Parts 160 and 164.</li>
+            <li><strong>Administrative Safeguards:</strong> Access to any client data is restricted to authorized personnel only. All team members receive training on HIPAA requirements and data handling procedures.</li>
+            <li><strong>Technical Safeguards:</strong> We use encryption (AES-256) for data in transit and at rest, secure authentication, and access controls on all systems that may contain client information.</li>
+            <li><strong>Compliance:</strong> All ad campaigns and website content are reviewed for compliance with healthcare advertising regulations. We do not use patient testimonials, before/after images, or any identifying patient information without proper written authorization.</li>
+            <li><strong>Breach Notification:</strong> In the unlikely event of a data breach, we commit to notifying affected clients within five (5) business days of discovery, in accordance with HIPAA breach notification requirements.</li>
+            <li><strong>Data Minimization:</strong> We follow the minimum necessary standard — we only request, use, or disclose the minimum amount of information needed to accomplish the intended purpose.</li>
+          </ul>
+          <p class="doc-p">A copy of our standard Business Associate Agreement is available upon request. Please contact us at <a href="mailto:j.falero@signalmatrixai.com">j.falero@signalmatrixai.com</a> for a copy.</p>
+          <h3 class="doc-h3">5.1 AI Receptionist Privacy Practices</h3>
+          <p class="doc-p">Our AI Receptionist product uses voice recognition and natural language processing to handle patient inquiries. When you call the AI Receptionist:</p>
+          <ul class="doc-ul">
+            <li><strong>Recording Notice:</strong> Calls are recorded and transcribed for quality assurance and system training. A voice prompt will notify you at the beginning of each call.</li>
+            <li><strong>Voice Biometrics:</strong> We do not use voice recordings for biometric identification purposes.</li>
+            <li><strong>Data Retention:</strong> Recordings are retained for 30 days unless the call results in an appointment, in which case it is retained as part of the client's customer record.</li>
+            <li><strong>Human Escalation:</strong> You may request to speak with a human representative at any time by saying "transfer me to a person."</li>
+            <li><strong>Opt-Out:</strong> If you do not wish to interact with the AI, you may hang up and call our main office line at <a href="tel:4074944716">(407) 494-4716</a>.</li>
+          </ul>
+        </div>
+
+        <!-- S8 -->
+        <div id="s8" class="doc-section">
+          <h2 class="doc-h2">8. Cookies and Tracking Technologies</h2>
+          <p class="doc-p">We use the following types of cookies:</p>
+          <ul class="doc-ul">
+            <li><strong>Essential Cookies:</strong> Required for website functionality (session management, security).</li>
+            <li><strong>Analytics Cookies:</strong> Help us understand how visitors interact with our website (e.g., Google Analytics).</li>
+            <li><strong>Marketing Cookies:</strong> Used to deliver relevant advertisements and track campaign performance.</li>
+            <li><strong>Third-Party Cookies:</strong> Some cookies are placed by third-party services we use, including Google Analytics. These third parties may collect information about your online activities across different websites.</li>
+          </ul>
+          <p class="doc-p">You can control cookies through your browser settings. Disabling certain cookies may limit website functionality.</p>
+          <h3 class="doc-h3">6.1 Cookie Consent Management</h3>
+          <p class="doc-p">When you first visit our website, you will see a cookie banner. Clicking "Accept" enables all cookies. Clicking "Decline" disables marketing and analytics cookies but allows essential cookies required for website functionality. You can change your cookie preferences at any time through the cookie settings link in our website footer. Your consent expires after 12 months, at which point you will be re-prompted.</p>
+        </div>
+
+        <!-- S9 -->
+        <div id="s9" class="doc-section">
+          <h2 class="doc-h2">9. Data Security</h2>
+          <p class="doc-p">We implement industry-standard security measures to protect your information, including:</p>
+          <ul class="doc-ul">
+            <li>SSL/TLS encryption for data in transit</li>
+            <li>Secure data storage with access controls</li>
+            <li>Regular security assessments and updates</li>
+            <li>Employee training on data protection practices</li>
+          </ul>
+          <p class="doc-p">No method of transmission over the Internet is 100% secure. While we strive to protect your information, we cannot guarantee absolute security.</p>
+        </div>
+
+        <!-- S10 -->
+        <div id="s10" class="doc-section">
+          <h2 class="doc-h2">10. Data Retention</h2>
+          <p class="doc-p">We retain your personal information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required by law. Contact form submissions are retained for up to 24 months unless you request earlier deletion.</p>
+          <ul class="doc-ul">
+            <li><strong>Voice Recordings (AI Receptionist):</strong> 30 days from the date of recording, unless you become a client, in which case recordings are retained as part of your client file for the duration of the engagement plus 7 years.</li>
+            <li><strong>Chat Transcripts (AI Assistant):</strong> 90 days from the date of conversation, unless the conversation results in a service inquiry, in which case it is retained for 24 months.</li>
+            <li><strong>Analytics Data (Cookies):</strong> Google Analytics data is retained for 26 months per our configuration.</li>
+          </ul>
+        </div>
+
+        <!-- S11 -->
+        <div id="s11" class="doc-section">
+          <h2 class="doc-h2">11. Your Rights</h2>
+          <p class="doc-p">Depending on your location, you may have the following rights:</p>
+          <ul class="doc-ul">
+            <li><strong>Access:</strong> Request a copy of the personal information we hold about you.</li>
+            <li><strong>Correction:</strong> Request correction of inaccurate or incomplete information.</li>
+            <li><strong>Deletion:</strong> Request deletion of your personal information.</li>
+            <li><strong>Opt-Out:</strong> Unsubscribe from marketing communications at any time.</li>
+            <li><strong>Data Portability:</strong> Request your data in a portable format.</li>
+          </ul>
+          <p class="doc-p">To exercise any of these rights, contact us at <a href="mailto:j.falero@signalmatrixai.com">j.falero@signalmatrixai.com</a>.</p>
+          <h3 class="doc-h3">9.1 State Privacy Rights</h3>
+          <p class="doc-p">If you are a resident of Virginia, Colorado, Connecticut, Utah, Oregon, Montana, Texas, or another state with a comprehensive privacy law, you may have additional rights including:</p>
+          <ul class="doc-ul">
+            <li>The right to confirm whether we process your personal data</li>
+            <li>The right to correct inaccuracies in your personal data</li>
+            <li>The right to delete your personal data</li>
+            <li>The right to opt out of targeted advertising, sale of personal data, or profiling</li>
+            <li>The right to appeal our decision regarding your privacy rights request</li>
+          </ul>
+          <p class="doc-p">To exercise these rights, contact us at <a href="mailto:j.falero@signalmatrixai.com">j.falero@signalmatrixai.com</a>. We will respond within 45 days.</p>
+        </div>
+
+        <!-- S12 -->
+        <div id="s12" class="doc-section">
+          <h2 class="doc-h2">12. California Privacy Rights (CCPA)</h2>
+          <p class="doc-p">If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA), including the right to know what personal information we collect, the right to delete your information, and the right to opt out of the sale of your information. We do not sell personal information.</p>
+        </div>
+
+        <!-- S13 -->
+        <div id="s13" class="doc-section">
+          <h2 class="doc-h2">13. GDPR Rights (EEA/UK Users)</h2>
+          <p class="doc-p">If you are located in the European Economic Area (EEA) or the United Kingdom (UK), the General Data Protection Regulation (GDPR) and UK GDPR provide you with additional rights regarding your personal data.</p>
+          <p class="doc-p"><strong>Lawful Basis for Processing:</strong> We process your personal data on the following legal bases:</p>
+          <ul class="doc-ul">
+            <li><strong>Contract Performance (Article 6(1)(b)):</strong> Processing necessary to perform our obligations under our service agreement with you.</li>
+            <li><strong>Legitimate Interest (Article 6(1)(f)):</strong> Processing for our legitimate business interests, such as improving our Services, ensuring security, and communicating with you about relevant opportunities.</li>
+            <li><strong>Consent (Article 6(1)(a)):</strong> Where you have given specific, informed consent for a particular processing activity (e.g., marketing communications, analytics cookies). You may withdraw consent at any time.</li>
+            <li><strong>Legal Obligation (Article 6(1)(c)):</strong> Processing required to comply with applicable laws and regulations.</li>
+          </ul>
+          <p class="doc-p"><strong>Additional Rights Under GDPR:</strong> EEA/UK users have the right to:</p>
+          <ul class="doc-ul">
+            <li><strong>Right to Object (Article 21):</strong> Object to processing based on legitimate interest, including profiling. We will cease processing unless we demonstrate compelling legitimate grounds.</li>
+            <li><strong>Right to Restrict Processing (Article 18):</strong> Request restriction of processing while we verify your objection or data accuracy.</li>
+            <li><strong>Right to Withdraw Consent:</strong> Withdraw consent at any time for processing activities based on consent.</li>
+            <li><strong>Right to Lodge a Complaint:</strong> File a complaint with your local Data Protection Authority (DPA). A list of EU DPAs is available at <a href="https://edpb.europa.eu" target="_blank" rel="noopener">edpb.europa.eu</a>. For UK residents, contact the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.</li>
+          </ul>
+          <p class="doc-p"><strong>Data Protection Contact:</strong> For GDPR-related inquiries, please contact us at <a href="mailto:j.falero@signalmatrixai.com">j.falero@signalmatrixai.com</a> with the subject line "GDPR Inquiry."</p>
+          <p class="doc-p"><strong>Cross-Border Transfers:</strong> Your data is processed in the United States. For transfers from the EEA/UK to the US, we rely on the EU-US Data Privacy Framework (where applicable) and/or Standard Contractual Clauses (SCCs) approved by the European Commission. Copies of our SCCs are available upon request.</p>
+          <p class="doc-p"><strong>Data Processing Agreement:</strong> We provide a comprehensive Data Processing Agreement (DPA) that addresses GDPR Article 28 requirements. To request a copy, email us with the subject line "DPA Request."</p>
+        </div>
+
+        <!-- S14 -->
+        <div id="s14" class="doc-section">
+          <h2 class="doc-h2">14. Children's Privacy</h2>
+          <p class="doc-p">Our website and services are not directed to individuals under the age of 18. We do not knowingly collect personal information from children. If you believe we have collected information from a minor, please contact us immediately.</p>
+        </div>
+
+        <!-- S15 -->
+        <div id="s15" class="doc-section">
+          <h2 class="doc-h2">15. Third-Party Links</h2>
+          <p class="doc-p">Our website may contain links to third-party websites. We are not responsible for the privacy practices of these external sites. We encourage you to review their privacy policies before providing any personal information.</p>
+        </div>
+
+        <!-- S16 -->
+        <div id="s16" class="doc-section">
+          <h2 class="doc-h2">16. Changes to This Policy</h2>
+          <p class="doc-p">We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date. We encourage you to review this policy periodically.</p>
+        </div>
+
+        <!-- S17 -->
+        <div id="s17" class="doc-section">
+          <h2 class="doc-h2">17. Do Not Track Signals</h2>
+          <p class="doc-p">Some browsers include a "Do Not Track" feature. Our website does not currently respond to Do Not Track signals. You can control tracking through your cookie preferences and browser settings as described in Section 6.</p>
+        </div>
+
+        <!-- S18 -->
+        <div id="s18" class="doc-section">
+          <h2 class="doc-h2">18. User-Generated Content</h2>
+          <p class="doc-p">If you submit testimonials, reviews, or other content to us, you grant us a non-exclusive, worldwide, royalty-free license to use, reproduce, and display that content in our materials. We will not use any content that contains Protected Health Information (PHI) or patient-identifying information without a signed authorization.</p>
+        </div>
+
+        <!-- S19 -->
+        <div id="s19" class="doc-section">
+          <h2 class="doc-h2">19. Contact Us</h2>
+          <p class="doc-p">If you have questions or concerns about this Privacy Policy, please contact us:</p>
+          <div style="background: var(--navy-700); border: 1px solid var(--stroke-1); border-radius: var(--radius-lg); padding: 24px 28px; margin: 16px 0 24px;">
+            <p style="font-size: 16px; font-weight: 600; color: var(--fg); margin: 0 0 4px 0;">SignalMatrix AI</p>
+            <p style="font-size: 14px; color: var(--fg-mute); margin: 0 0 2px 0;">Orlando, FL</p>
+            <p style="font-size: 14px; margin: 0 0 2px 0;"><a href="mailto:j.falero@signalmatrixai.com">j.falero@signalmatrixai.com</a></p>
+            <p style="font-size: 14px; color: var(--fg-mute); margin: 0;"><a href="tel:4074944716" style="color: var(--fg-mute);">(407) 494-4716</a></p>
+          </div>
+          <p class="doc-p">For priority handling, please use the following subject lines when emailing us:</p>
+          <ul class="doc-ul">
+            <li><strong>"Privacy Rights Request"</strong> — For access, correction, deletion, or portability requests</li>
+            <li><strong>"HIPAA Inquiry"</strong> — For HIPAA-related questions</li>
+            <li><strong>"BAA Request"</strong> — To request a Business Associate Agreement</li>
+            <li><strong>"DPA Request"</strong> — To request our Data Processing Agreement</li>
+            <li><strong>"AI Processing Rights Request"</strong> — For AI-related data processing inquiries or to request human review of AI outputs</li>
+            <li><strong>"GDPR Inquiry"</strong> — For GDPR-specific questions or to exercise EEA/UK data rights</li>
+            <li><strong>"Sub-Processor Inquiry"</strong> — For questions about our third-party sub-processors</li>
+            <li><strong>"Security Incident"</strong> — To report a suspected data breach or security concern</li>
+          </ul>
+          <p class="doc-p">We will verify your identity before processing any privacy rights request and respond within 30 days (45 days for CCPA/CPRA requests).</p>
+        </div>
+
+      </div><!-- end doc content -->
+    </div><!-- end layout -->
+  </div><!-- end shell -->
+</section>
+
+<!-- AUDIT BANNER -->
+<section style="padding: 96px 0; background: var(--navy-900); position: relative; overflow: hidden; border-top: 1px solid var(--stroke-3);">
+  <div style="position: absolute; inset: 0; background: radial-gradient(ellipse 60% 80% at 50% 100%, rgba(0,255,136,0.07) 0%, transparent 70%); pointer-events: none;"></div>
+  <div class="shell" style="max-width: 1280px; margin: 0 auto; padding: 0 64px; text-align: center; position: relative; z-index: 1;">
+    <div style="margin-bottom: 16px; display: inline-flex; align-items: center; gap: 12px;">
+      <span style="display: inline-block; width: 48px; height: 2px; background: var(--brand-green);"></span>
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg);">Ready to grow?</span>
+      <span style="display: inline-block; width: 48px; height: 2px; background: var(--brand-green);"></span>
+    </div>
+    <h2 style="font-family: var(--font-display); font-size: 48px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; color: var(--fg); margin: 0 0 20px 0; text-wrap: balance;">Get Your Free AI Revenue Audit</h2>
+    <p style="font-size: 18px; line-height: 1.55; color: var(--fg-mute); max-width: 560px; margin: 0 auto 36px; text-wrap: pretty;">No obligation. 30 minutes. Walk away with a clear picture of where your practice is leaking revenue — and exactly how to fix it.</p>
+    <a href="/contact/" style="display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 8px; background: var(--brand-green); color: #001F11; font-size: 15px; font-weight: 600; letter-spacing: -0.005em; text-decoration: none; transition: all 200ms var(--ease-out);" onmouseover="this.style.filter='brightness(1.10)';this.style.transform='translateY(-2px)';" onmouseout="this.style.filter='';this.style.transform='';">
+      Book Your Free Audit <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="shell">
+    <div class="foot-top">
+      <!-- Brand column -->
+      <div class="foot-brand">
+        <img src="/assets/img/logo.png" alt="SignalMatrix AI">
+        <p>AI-Powered Lead Generation &amp; Revenue Systems for Healthcare, Education, Service, and Product Businesses.</p>
+        <div class="foot-contact">
+          <a href="tel:4074944716">(407) 494-4716</a>
+          <a href="mailto:j.falero@signalmatrixai.com">j.falero@signalmatrixai.com</a>
+        </div>
+        <div class="foot-socials">
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8h4.56v14H.22V8zM8.34 8h4.37v1.91h.06c.61-1.15 2.1-2.36 4.32-2.36 4.62 0 5.47 3.04 5.47 7v8.45h-4.56v-7.49c0-1.79-.03-4.1-2.5-4.1-2.5 0-2.88 1.95-2.88 3.97V22H8.34V8z"></path></svg>
+          </a>
+          <a href="#" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21.5l-7.5 8.57L23 22h-6.828l-5.34-6.998L4.7 22H1.44l8.01-9.16L1 2h6.96l4.83 6.4L18.244 2zm-1.197 18h1.84L7.06 4H5.09L17.047 20z"></path></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <!-- Verticals -->
+      <div class="foot-col">
+        <h5>Verticals</h5>
+        <ul>
+          <li><a href="/healthcare/">Healthcare</a></li>
+          <li><a href="/education/">Education</a></li>
+          <li><a href="/service/">Service</a></li>
+          <li><a href="/product/">Product</a></li>
+        </ul>
+      </div>
+      <!-- Solutions -->
+      <div class="foot-col">
+        <h5>Solutions</h5>
+        <ul>
+          <li><a href="/aeo-llm-visibility/">AEO / LLM Visibility</a></li>
+          <li><a href="/ai-agents/">Intelligent Automation</a></li>
+          <li><a href="/ai-crm/">CRM Revenue Capture</a></li>
+        </ul>
+      </div>
+      <!-- Company -->
+      <div class="foot-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+        </ul>
+      </div>
+      <!-- CTA column -->
+      <div class="foot-cta">
+        <h5>Ready to Grow?</h5>
+        <p>Get found on Google and ChatGPT, automate customer conversations, and recover revenue. Three systems, one platform.</p>
+        <button class="btn btn--primary foot-cta-btn" onclick="window.location='/contact/'">Book Your Free Strategy Call →</button>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <div class="foot-badges">
+        <span class="foot-badge">
+          <span class="foot-badge-ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span>SOC 2 Ready
+        </span>
+        <span class="foot-badge">
+          <span class="foot-badge-ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span>256-bit Encrypted
+        </span>
+        <span class="foot-badge">
+          <span class="foot-badge-ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>BAA Available
+        </span>
+      </div>
+      <div></div>
+      <div class="foot-legal">
+        © 2026 SignalMatrix AI. All rights reserved. ·
+        <a href="/privacy-policy/" style="color:var(--brand-green);">Privacy Policy</a> ·
+        <a href="/terms/">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@0.453.0/dist/umd/lucide.js"></script>
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

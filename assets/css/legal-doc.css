@@ -1,0 +1,35 @@
+/* ============================================================
+   SignalMatrix AI — Legal document pages
+   Table-of-contents rail, doc typography. Used by Privacy Policy,
+   Terms of Service, and similar long-form legal pages.
+   ============================================================ */
+
+a { color: var(--brand-green); text-decoration: none; }
+a:hover { color: var(--brand-green-soft); text-decoration: underline; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+.toc-link { display: block; padding: 6px 12px; border-radius: 6px; font-size: 12px; color: var(--fg-dim); text-decoration: none; transition: all 150ms; border-left: 2px solid transparent; line-height: 1.4; }
+.toc-link:hover { color: var(--fg-mute); background: var(--navy-700); text-decoration: none; }
+.toc-link.active { color: var(--brand-green); border-left-color: var(--brand-green); background: var(--brand-green-tint); }
+.doc-h2 { font-size: 22px; font-weight: 600; color: var(--fg); margin: 0 0 16px 0; padding-top: 40px; letter-spacing: -0.01em; }
+.doc-h3 { font-size: 18px; font-weight: 500; color: var(--fg-mute); margin: 28px 0 12px 0; letter-spacing: -0.005em; }
+.doc-p { font-size: 16px; line-height: 1.7; color: rgba(203, 213, 225, 0.9); margin: 0 0 16px 0; text-wrap: pretty; }
+.doc-ul { margin: 0 0 16px 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 8px; }
+.doc-ul li { font-size: 16px; line-height: 1.65; color: rgba(203, 213, 225, 0.9); }
+.doc-ul li strong { color: var(--fg); font-weight: 600; }
+.doc-p strong { color: var(--fg); font-weight: 600; }
+.doc-section { border-top: 1px solid var(--stroke-3); }
+.doc-section:first-child { border-top: none; }
+.doc-section:first-child .doc-h2 { padding-top: 0; }
+
+@media (max-width: 1024px) {
+  .toc-rail { display: none !important; }
+  .doc-layout { grid-template-columns: 1fr !important; }
+  .toc-mobile { display: block !important; }
+}
+@media (max-width: 768px) {
+  .hero-h1 { font-size: 40px !important; }
+}
+details summary { list-style: none; cursor: pointer; }
+details summary::-webkit-details-marker { display: none; }
